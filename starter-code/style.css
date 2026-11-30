@@ -100,6 +100,7 @@
       background-color: var(--purple-800);
     }
 }
+/* Fixa sök och hamborgar knapparna.*/
 .icon-btn{
     background: transparent; 
     border: none;
