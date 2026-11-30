@@ -48,7 +48,7 @@
 
     box-sizing: border-box;
 }
-
+/* Flexbox container, for logotypen, nav och knappen.*/
 .header{
   padding-block: calc(var(--spacing) * 2);
   display: flex;
@@ -56,8 +56,7 @@
   justify-content: space-between;
   align-items: center;
   
-  /*gap: var(--space-sm);*/
-
+/* inline-flex håller ihop glitter svg och Evently.*/
 & .logo {
   display: inline-flex; 
   align-items: center; 
@@ -67,15 +66,15 @@
   color: var(--gray-900);
   text-decoration: none;
 & svg {
-  color: var(--grey-900);
+  color: var(--gray-900);
 }
 }
 }
-
+/* För att nav listan blir dold för mobiler. */
 .nav {
    display: none; 
 }
-
+/* Grupperar sök och knapparna medan döljer höger knappen för mobilen.*/
 .header-actions{
     display: flex; 
     align-items: center; 
@@ -84,16 +83,7 @@
     display: none;
 }
 }
-
-.icon-btn{
-    background: transparent; 
-    border: none; 
-    color: var(--gray-900); 
-    cursor: pointer; 
-    display: inline-flex; 
-    padding: calc(var(--spacing) * 2);
-}
-
+/* Stayla knapparna i headern */
 .btn{
     display: inline-flex; 
     align-items: center; 
@@ -110,7 +100,12 @@
       background-color: var(--purple-800);
     }
 }
+.icon-btn{
+    background: transparent; 
+    border: none;
+}
 
+/*Ser till att mitt knapparna och höger knappen syns på datr. */
 @media (min-width: 960px) {
 .nav{
     display: block;
@@ -125,7 +120,7 @@
 }
 }
 }
-
+/* Doljer Hamborgar menu på dator. */
 .menu-toggle{
     display: none;
 }
