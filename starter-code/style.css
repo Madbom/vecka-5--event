@@ -67,21 +67,12 @@
   text-decoration: none;
 & svg {
   color: var(--gray-900);
-}
+    }
 }
 }
 /* För att nav listan blir dold för mobiler. */
 .nav {
    display: none; 
-}
-/* Grupperar sök och knapparna medan döljer höger knappen för mobilen.*/
-.header-actions{
-    display: flex; 
-    align-items: center; 
-    gap: calc(var(--spacing) * 2);
-& .btn-primary{
-    display: none;
-}
 }
 /* Stayla knapparna i headern */
 .btn{
@@ -100,10 +91,70 @@
       background-color: var(--purple-800);
     }
 }
-/* Fixa sök och hamborgar knapparna.*/
+
+.btn-secondary{
+    border-style: solid;
+    color: var(--purple-600);
+   &:hover {
+      background-color: var(--purple-100);
+    }
+}
+
+/* Tar bort grå bakgrund på sök och hamborgar knapparna.*/
 .icon-btn{
     background: transparent; 
     border: none;
+}
+.hero{
+    display: grid; 
+    grid-template-columns: 1fr;
+    padding-block: calc(var(--spacing) * 8);
+    gap: calc(var(--spacing) * 8);
+}
+.hero-content{
+    display: flex; 
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: calc(var(--spacing) * 4);
+    & h1{
+        font-size: clamp(1.85rem, 4vw, 3.25rem);
+        font-weight: 800;
+    }
+    & p{
+        font-size: clamp(1rem, 1.5vw, 1.125rem);
+    }
+    /* Grupperar sök och knapparna medan döljer höger knappen för mobilen.*/
+    & .header-actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--spacing) * 3);
+    align-items: center;
+    & .btn-primary{
+    display: none;
+    }
+}
+}
+/* Hero frasen*/
+.hero-slogan{
+    display: inline-block;
+    background-color: var(--purple-200);
+    padding: calc(var(--spacing) * 1.5) calc(var(--spacing) * 3.5);
+    font: var(--font-inter);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+/*Tre bilder på hero, för mobil */
+.hero-gallery{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: calc(var(--spacing) * 2);
+    & img{
+    border-radius: calc(var(--spacing) * 3); 
+    object-fit: cover; 
+    width: 100%; 
+    height: 100%;
+    }
 }
 
 /*Ser till att mitt knapparna och höger knappen syns på datr. */
@@ -117,8 +168,7 @@
 
 & a:hover{
     color: var(--purple-600);
-    
-}
+    }
 }
 }
 /* Doljer Hamborgar menu på dator. */
@@ -129,6 +179,24 @@
 .header-actions .btn-primary{
     display: inline-flex;
 }
+.hero{
+    grid-template-columns: 1fr 1fr; 
+    align-items: center;
+    padding-block: calc(var(--spacing) * 14);
+}
+.hero-gallery{
+    grid-template-columns: 1.15fr 0.85fr;
+  &  img:first-child{
+    grid-row: span 2;
+  }
+  & img{
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    border-radius: calc(var(--spacing) * 3);
+  }
+}
+
 }
 
 img {
@@ -172,8 +240,6 @@ h6 {
 p {
     text-wrap: pretty;
 }
-
-
 
 /* Custom premium scrollbar */
 ::-webkit-scrollbar {
