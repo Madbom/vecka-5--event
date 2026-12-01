@@ -108,7 +108,7 @@
 .hero{
     display: grid; 
     grid-template-columns: 1fr;
-    padding-block: calc(var(--spacing) * 8);
+    padding-block: calc(var(--spacing) * 7);
     gap: calc(var(--spacing) * 8);
 }
 .hero-content{

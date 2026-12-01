@@ -124,28 +124,42 @@
                 </div>
             </div>
             <div class="img hero-gallery">
-                <img src="https://picsum.photos/seed/disco/300/400" alt="Konsert eller utomhusevenemang">
-                <img src="https://picsum.photos/seed/street-night/200/200" alt="Lugn gata nattetid">
-                <img src="https://picsum.photos/seed/camera/200/200" alt="Kamera">
+                <img src="image-1.jpg" alt="Konsert">
+                <img src="https://picsum.photos/id/195/200/200" alt="Lugn gata nattetid">
+                <img src="https://picsum.photos/id/250/200/200" alt="Kamera">
             </div>
-            
+        <section class="search full-width">
+            <form action="#" method="get">
+              <h2>Hitta rätt evenemang</h2>
+              <div class="form-row">
+                <div>
+                  <label for="word">Sökord</label>
+                  <input type="text" id="word" name="word" placeholder="Sök på t.ex. konsert, yoga ... ">
+                </div>
+                <div>                        
+                  <label for="kategori">Kategori</label>
+                  <select id="kategori" name="kategori"> 
+                  <option value="category">Alla kategorier</option>
+                  <option value="concert">Konsert</option>
+                  <option value="market">Marknad</option>
+                  <option value="workshop">Workshop</option>
+                  <option value="familj">Familj</option>
+                  <option value="sport-health">Sport / Hälsa</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="date">Datum</label>
+                  <input type="date" id="date" name="date">
+                </div>
+                <div>
+                  <input type="submit" class="btn btn-primary" value="Sök evenemang">
+                </div>
+              </div>
+            </form>
         </section>
-
-
-        Hitta rätt evenemang
-
-        Sökord
-        Kategori
-        Alla kategorier
-        Konsert
-        Marknad
-        Workshop
-        Familj
-        Sport / Hälsa
-        Datum
-        Sök evenemang
-
-        Populära evenemang
+           
+        <section class="events">
+                  Populära evenemang
         Se alla evenemang
 
         Indie Night med Nova Sun
@@ -179,20 +193,24 @@
         3 juni
         Vasateatern, Göteborg
 
-
-        Gratis & prisvärt
-        Hitta massor av evenemang som är gratis eller snälla mot plånboken.
+        </section>
 
 
-        För alla åldrar
-        Aktiviteter för både stora och små - hitta något som passar hela familjen.
+        <section class="features full-width">
+            Gratis & prisvärt
+            Hitta massor av evenemang som är gratis eller snälla mot plånboken.
 
-        Nära dig
-        Upptäck evenemang i ditt område och stöd lokala arrangörer.
+
+            För alla åldrar
+            Aktiviteter för både stora och små - hitta något som passar hela familjen.
+
+            Nära dig
+            Upptäck evenemang i ditt område och stöd lokala arrangörer.
+        </section>
     </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer full-width">
         Evently
         Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din
         vardag.
