@@ -124,9 +124,9 @@
                 </div>
             </div>
             <div class="img hero-gallery">
-                <img src="https://picsum.photos/id/158/250/400" alt="Konsert">
-                <img src="https://picsum.photos/id/195/200/200" alt="Lugn gata nattetid">
-                <img src="https://picsum.photos/id/250/200/200" alt="Kamera">
+                <img src="https://picsum.photos/id/158/250/400" alt="Konsert" loading="lazy">
+                <img src="https://picsum.photos/id/195/200/200" alt="Lugn gata nattetid" loading="lazy">
+                <img src="https://picsum.photos/id/250/200/200" alt="Kamera" loading="lazy">
             </div>
         </section>
         <section class="search full-width">
@@ -159,41 +159,151 @@
             </form>
         </section>
            
-        <section class="events">
-                  Populära evenemang
-        Se alla evenemang
-
-        Indie Night med Nova Sun
-        Konsert
-        24 maj
-        Pustervik, Göteborg
-
-        Vårmarknad i Slottsskogen
-        Marknad
-        25 maj
-        Slottsskogen, Göteborg
-
-        Keramikkurs för nybörjare
-        Workshop
-        27 maj
-        Studio Lera, Göteborg
-
-        Barnteater: Den lilla sjöjungfrun
-        Familj
-        31 maj
-        Folkteatern, Göteborg
-
-        Morgonlöpning & frukost
-        Sport
-        1 juni
-        Slottsskogen, Göteborg
-
-
-        Jazzkväll på Vasateatern
-        Konsert
-        3 juni
-        Vasateatern, Göteborg
-
+        <section class="events" aria-labelledby="populara-rubrik">
+          <div class="section-header">
+            <h2 id="populara-rubrik">Populära evenemang</h2>
+            <a href="#">Se alla evenemang &rarr;</a>
+          </div>
+          <div class="event-grid">
+            <!-- Kort 1 Konsert-->
+            <article class="event-card">
+              <div class="card-media"> 
+                <img src="https://picsum.photos/id/452/300/200" alt="Konsert" loading="lazy">
+                  <button type="button" class="favorite-btn" aria-label="Spara evenemang">
+                    <!-- heart icon -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                        </path>
+                    </svg>
+                  </button>
+              </div>
+              <div class="card-content">
+                <div class="card-action">
+                  <span class="mark concert">KONSERT</span>
+                  <time datetime="2026-05-24">24 maj</time>
+                </div>
+                <h3> Indie Night med Nova Sun</h3>
+                <p>Pustervik, Göteborg</p>
+              </div>
+            </article>
+            <!-- Kort 2 Marknad-->
+            <article class="event-card">
+              <div class="card-media"> 
+                <img src="https://picsum.photos/id/459/300/200" alt="Marknad" loading="lazy">
+                  <button type="button" class="favorite-btn" aria-label="Spara evenemang">
+                    <!-- heart icon -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                        </path>
+                    </svg>
+                  </button>
+              </div>
+              <div class="card-content">
+                <div class="card-action">
+                  <span class="mark market">MARKNAD</span>
+                  <time datetime="2026-05-25">25 maj</time>
+                </div>
+                <h3>Vårmarknad i Slottsskogen</h3>
+                <p>Slottsskogen, Göteborg</p>
+              </div>
+            </article>
+            <!-- Kort 3 Workshop-->
+            <article class="event-card">
+              <div class="card-media"> 
+                <img src="https://picsum.photos/id/137/300/200" alt="Workshop" loading="lazy">
+                  <button type="button" class="favorite-btn" aria-label="Spara evenemang">
+                    <!-- heart icon -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                        </path>
+                    </svg>
+                  </button>
+              </div>
+              <div class="card-content">
+                <div class="card-action">
+                  <span class="mark workshop">WORKSHOP</span>
+                  <time datetime="2026-05-27">27 maj</time>
+                </div>
+                <h3>Keramikkurs för nybörjare</h3>
+                <p>Studio Lera, Göteborg</p>
+              </div>
+            </article>
+            <!-- Kort 4 Familj-->
+            <article class="event-card">
+              <div class="card-media"> 
+                <img src="https://picsum.photos/id/1084/300/200" alt="Familj" loading="lazy">
+                  <button type="button" class="favorite-btn" aria-label="Spara evenemang">
+                    <!-- heart icon -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                        </path>
+                    </svg>
+                  </button>
+              </div>
+              <div class="card-content">
+                <div class="card-action">
+                  <span class="mark family">FAMILJ</span>
+                  <time datetime="2026-05-31">31 maj</time>
+                </div>
+                <h3>Barnteater: Den lilla sjöjungfrun</h3>
+                <p>Folkteatern, Göteborg</p>
+              </div>
+            </article>
+            <!-- Kort 5 Sport-->
+            <article class="event-card">
+              <div class="card-media"> 
+                <img src="https://picsum.photos/id/473/300/200" alt="Sport" loading="lazy">
+                  <button type="button" class="favorite-btn" aria-label="Spara evenemang">
+                    <!-- heart icon -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                        </path>
+                    </svg>
+                  </button>
+              </div>
+              <div class="card-content">
+                <div class="card-action">
+                  <span class="mark sport">SPORT</span>
+                  <time datetime="2026-06-01">1 juni</time>
+                </div>
+                <h3>Morgonlöpning & frukost</h3>
+                <p>Slottsskogen, Göteborg</p>
+              </div>
+            </article>
+            <!-- Kort 6 Konsert-->
+            <article class="event-card">
+              <div class="card-media"> 
+                <img src="https://picsum.photos/id/1082/300/200" alt="Konsert" loading="lazy">
+                  <button type="button" class="favorite-btn" aria-label="Spara evenemang">
+                    <!-- heart icon -->
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                        </path>
+                    </svg>
+                  </button>
+              </div>
+              <div class="card-content">
+                <div class="card-action">
+                  <span class="mark concert">KONSERT</span>
+                  <time datetime="2026-06-03">3 juni</time>
+                </div>
+                <h3>Jazzkväll på Vasateatern</h3>
+                <p>Vasateatern, Göteborg</p>
+              </div>
+            </article>
+          </div>
         </section>
 
 
