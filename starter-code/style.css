@@ -274,67 +274,13 @@
 .features{
     background-color: var(--mint-50); 
     padding-block: calc(var(--spacing) * 8);
-}
-.features-grid{
+
+& .features-grid{
     grid-template-columns: 1fr;
     gap: calc(var(--spacing) * 10); 
     text-align: left;
 }
-/*Ser till att mitt knapparna och höger knappen syns på datr. */
-@media (min-width: 960px) {
-.nav{
-    display: block;
-& ul{
-    display: flex; 
-    align-items: center; 
-    gap: calc(var(--spacing) * 6);
-
-& a:hover{
-    color: var(--purple-600);
-    }
-}
-}
-/* Doljer Hamborgar menu på dator. */
-.menu-toggle{
-    display: none;
-}
-
-.header-actions .btn-primary{
-    display: inline-flex;
-}
-.hero{
-    grid-template-columns: 1fr 1fr; 
-    align-items: center;
-    padding-block: calc(var(--spacing) * 14);
-}
-.hero-gallery{
-    grid-template-columns: 1.15fr 0.85fr;
-  &  img:first-child{
-    grid-row: span 2;
-  }
-  & img{
-    width: 100%; 
-    height: 100%; 
-    object-fit: cover; 
-    border-radius: calc(var(--spacing) * 3);
-  }
-}
-.form-row{
-    grid-template-columns: 1.5fr 1fr 1fr auto; 
-    align-items: end;
-}
-.events{
-& .event-grid{
-    grid-template-columns: 1fr 1fr 1fr;
-    }
-}
-.features {
-    & .features-grid {
-        display: grid; 
-        grid-template-columns: 1fr 1fr 1fr; 
-    }
-
-    & .feature-card{
+ & .feature-card{
         display: flex; 
         flex-direction: row; 
         align-items: center; 
@@ -355,6 +301,130 @@
     }
     & p{
         max-width: 30ch;
+    }
+}
+.footer{ 
+    background-color: var(--gray-950);
+    color: var(--gray-400); 
+    padding-block: calc(var(--spacing) * 10);
+    & .footer-grid{
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: calc(var(--spacing) * 8);
+    & h2{
+        color: var(--white); 
+        font-size: 1rem; 
+        margin-bottom: 
+        calc(var(--spacing) * 4);
+    }
+    & ul{
+        list-style: none; padding: 0; 
+        display: flex; 
+        flex-direction: column; 
+        gap: calc(var(--spacing) * 2.5);
+    }
+    & a{
+        color: var(--gray-400); 
+        text-decoration: none;
+    &:hover{
+        color: var(--white);
+        }
+    }
+    & .footer-logo{
+        display: inline-flex; 
+        align-items: center; 
+        gap: calc(var(--spacing) * 2); 
+        color: var(--white); 
+        margin-bottom: calc(var(--spacing) * 4);
+    }
+    & .social-links{
+        display: flex; 
+        gap: calc(var(--spacing) * 3); 
+        margin-top: 
+        calc(var(--spacing) * 5);
+    }
+    & .media-btn{
+        width: 2.5rem; 
+        height: 2.5rem; 
+        border-radius: 50%; 
+        border: 1px solid; 
+        background-color: transparent; 
+        color: var(--gray-800); 
+        display: inline-flex; 
+        align-items: center; 
+        justify-content: center; 
+        cursor: pointer;
+    }
+    & p { color: var(--gray-400);
+        max-width: 34ch;
+    }
+}
+}
+
+@media (min-width: 960px) {
+/*Ser till att mitten knapparna och hamborgar knappen syns på desktop. */    
+    .nav{
+        display: block;
+    & ul{
+        display: flex; 
+        align-items: center; 
+        gap: calc(var(--spacing) * 6);
+
+    & a:hover{
+        color: var(--purple-600);
+        }
+    }
+    }
+    /* Doljer Hamborgar menu på dator. */
+    .menu-toggle{
+        display: none;
+    }
+
+    .header-actions .btn-primary{
+        display: inline-flex;
+    }
+    .hero{
+        grid-template-columns: 1fr 1fr; 
+        align-items: center;
+        padding-block: calc(var(--spacing) * 14);
+    }
+    .hero-gallery{
+        grid-template-columns: 1.15fr 0.85fr;
+    &  img:first-child{
+        grid-row: span 2;
+    }
+    & img{
+        width: 100%; 
+        height: 100%; 
+        object-fit: cover; 
+        border-radius: calc(var(--spacing) * 3);
+    }
+    }
+    .form-row{
+        grid-template-columns: 1.5fr 1fr 1fr auto; 
+        align-items: end;
+    }
+    .events{
+    & .event-grid{
+        grid-template-columns: 1fr 1fr 1fr;
+        }
+    }
+
+    .features {
+    & .features-grid {
+        display: grid; 
+        grid-template-columns: 1fr 1fr 1fr; 
+    }
+    }
+
+    .footer{ 
+        
+     & .footer-grid{
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+     }
+     & .media-btn{
+        width: 3.25rem;
+        height: 3.25rem;
     }
 }
 }
